@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Verification</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Age Verification Required</h1>
+        <p>This content is restricted to users between 18 and 60 years old.</p>
+
+        <label for="age">Enter your age:</label>
+        <input type="number" id="age" placeholder="e.g. 25" min="1" max="120">
+
+        <button onclick="checkAge()">Verify Age</button>
+
+        <p id="error" class="error"></p>
+    </div>
+
+    <script src="c3.js"></script>
+</body>
+</html>
